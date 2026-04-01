@@ -1,0 +1,152 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "name": "Spaghetti Carbonara",
+      "category": "Pasta",
+      "ingredients": ["spaghetti", "œufs", "pancetta", "parmesan", "poivre noir", "sel"],
+      "steps": [
+        "Faire cuire les spaghetti al dente dans de l'eau salée.",
+        "Faire revenir la pancetta jusqu'à ce qu'elle soit croustillante.",
+        "Mélanger les œufs et le parmesan dans un bol.",
+        "Égoutter les pâtes et les mélanger hors du feu avec la pancetta.",
+        "Ajouter le mélange œufs-parmesan et remuer rapidement. Servir immédiatement."
+      ],
+      "duration": 25,
+      "image": "https://placehold.co/600x400?text=Carbonara"
+    },
+    {
+      "id": "2",
+      "name": "Poulet Rôti au Citron et Romarin",
+      "category": "Viande",
+      "ingredients": ["poulet entier", "citrons", "ail", "romarin frais", "huile d'olive", "sel", "poivre"],
+      "steps": [
+        "Préchauffer le four à 200°C.",
+        "Frotter le poulet avec l'huile d'olive, sel et poivre.",
+        "Introduire des quartiers de citron et du romarin à l'intérieur du poulet.",
+        "Cuire au four pendant 1h30 en arrosant régulièrement.",
+        "Laisser reposer 10 minutes avant de découper."
+      ],
+      "duration": 100,
+      "image": "https://placehold.co/600x400?text=Poulet+Roti"
+    },
+    {
+      "id": "3",
+      "name": "Riz au Lait Coco et Vanille",
+      "category": "Dessert",
+      "ingredients": ["riz rond", "lait de coco", "lait", "sucre", "gousse de vanille", "cannelle"],
+      "steps": [
+        "Rincer le riz.",
+        "Faire cuire le riz avec le lait, le lait de coco, le sucre et la vanille.",
+        "Remuer régulièrement pendant 25 minutes jusqu'à consistance crémeuse.",
+        "Servir tiède ou froid saupoudré de cannelle."
+      ],
+      "duration": 35,
+      "image": "https://placehold.co/600x400?text=Riz+au+Lait"
+    },
+    {
+      "id": "4",
+      "name": "Salade de Mangue Verte",
+      "category": "Entrée",
+      "ingredients": ["mangues vertes", "carottes", "cacahuètes grillées", "menthe", "sauce soja", "jus de citron", "piment"],
+      "steps": [
+        "Éplucher et râper les mangues et les carottes.",
+        "Mélanger avec la menthe ciselée et les cacahuètes.",
+        "Préparer la vinaigrette avec sauce soja, jus de citron et piment.",
+        "Assaisonner et servir frais."
+      ],
+      "duration": 15,
+      "image": "https://placehold.co/600x400?text=Salade+Mangue"
+    },
+    {
+      "id": "5",
+      "name": "Pizza Margherita",
+      "category": "Pizza",
+      "ingredients": ["pâte à pizza", "sauce tomate", "mozzarella", "basilic frais", "huile d'olive"],
+      "steps": [
+        "Préchauffer le four à 250°C.",
+        "Étaler la pâte et napper de sauce tomate.",
+        "Ajouter la mozzarella en tranches.",
+        "Cuire 8-10 minutes jusqu'à ce que la pâte soit dorée.",
+        "Ajouter le basilic et un filet d'huile d'olive avant de servir."
+      ],
+      "duration": 20,
+      "image": "https://placehold.co/600x400?text=Pizza+Margherita"
+    },
+    {
+      "id": "6",
+      "name": "Mofo Gasy (Beignets malgaches)",
+      "category": "Petit-déjeuner",
+      "ingredients": ["farine de riz", "sucre", "levure", "eau", "huile pour friture"],
+      "steps": [
+        "Mélanger la farine, le sucre et la levure avec de l'eau tiède.",
+        "Laisser reposer la pâte 1 heure.",
+        "Faire chauffer l'huile.",
+        "Faire frire des petites portions jusqu'à ce qu'elles soient dorées.",
+        "Servir chaud avec du miel ou du sucre."
+      ],
+      "duration": 80,
+      "image": "https://placehold.co/600x400?text=Mofo+Gasy"
+    },
+    {
+      "id": "7",
+      "name": "Tiramisu Classique",
+      "category": "Dessert",
+      "ingredients": ["biscuits cuillère", "mascarpone", "œufs", "sucre", "café fort", "cacao en poudre"],
+      "steps": [
+        "Séparer les blancs des jaunes d'œufs.",
+        "Battre les jaunes avec le sucre puis ajouter le mascarpone.",
+        "Tremper les biscuits dans le café.",
+        "Alterner couches de biscuits et crème.",
+        "Saupoudrer de cacao et réfrigérer au moins 4 heures."
+      ],
+      "duration": 30,
+      "image": "https://placehold.co/600x400?text=Tiramisu"
+    },
+    {
+      "id": "8",
+      "name": "Akaraje (Beignets de haricots)",
+      "category": "Entrée",
+      "ingredients": ["haricots blancs", "oignon", "ail", "piment", "sel", "huile"],
+      "steps": [
+        "Faire tremper les haricots toute la nuit.",
+        "Mixer les haricots avec oignon, ail et piment.",
+        "Battre le mélange pour l'aérer.",
+        "Faire frire par petites portions.",
+        "Servir chaud avec une sauce tomate épicée."
+      ],
+      "duration": 45,
+      "image": "https://placehold.co/600x400?text=Akaraje"
+    },
+    {
+      "id": "9",
+      "name": "Crème Brûlée",
+      "category": "Dessert",
+      "ingredients": ["crème liquide", "jaunes d'œufs", "sucre", "gousse de vanille"],
+      "steps": [
+        "Faire chauffer la crème avec la vanille.",
+        "Mélanger les jaunes d'œufs avec le sucre.",
+        "Verser la crème chaude sur les jaunes.",
+        "Cuire au bain-marie 40 minutes à 100°C.",
+        "Saupoudrer de sucre et caraméliser au chalumeau."
+      ],
+      "duration": 55,
+      "image": "https://placehold.co/600x400?text=Crème+Brûlée"
+    },
+    {
+      "id": "10",
+      "name": "Soupe de Légumes Maison",
+      "category": "Soupe",
+      "ingredients": ["carottes", "poireaux", "pommes de terre", "oignon", "bouillon de légumes", "persil"],
+      "steps": [
+        "Éplucher et couper tous les légumes en morceaux.",
+        "Faire revenir l'oignon puis ajouter les légumes.",
+        "Couvrir de bouillon et cuire 25 minutes.",
+        "Mixer partiellement pour garder des morceaux.",
+        "Servir avec du persil frais."
+      ],
+      "duration": 40,
+      "image": "https://placehold.co/600x400?text=Soupe+Legumes"
+    }
+  ]
+}

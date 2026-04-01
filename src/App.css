@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #fffaf0 0%, #fdf4e3 100%);
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+.app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  min-height: 100vh;
+}
+
+/* ==================== HEADER ==================== */
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+  background: white;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.header h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #e74c3c, #f39c12);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+
+.header p {
+  font-size: 1.3rem;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ==================== FILTERS ==================== */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.search-input {
+  padding: 14px 24px;
+  width: 420px;
+  border: 3px solid #eee;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  outline: none;
+  transition: all 0.4s ease;
+  background-color: white;
+}
+
+.search-input:focus {
+  border-color: #e74c3c;
+  box-shadow: 0 0 0 5px rgba(231, 76, 60, 0.15);
+  transform: scale(1.02);
+}
+
+.category-select {
+  padding: 14px 24px;
+  border: 3px solid #eee;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  outline: none;
+  background-color: white;
+  cursor: pointer;
+  min-width: 180px;
+  transition: all 0.3s ease;
+}
+
+.category-select:focus {
+  border-color: #e74c3c;
+  box-shadow: 0 0 0 5px rgba(231, 76, 60, 0.15);
+}
+
+/* ==================== LOADING & ERROR ==================== */
+.loading, .error {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 120px;
+  padding: 40px;
+}
+
+.error {
+  color: #e74c3c;
+  background-color: #fff0f0;
+  border: 2px solid #ffe0e0;
+  border-radius: 16px;
+  max-width: 700px;
+  margin: 120px auto;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2.5rem;
+  }
+  
+  .search-input {
+    width: 100%;
+    max-width: 350px;
+  }
+  
+  .filters {
+    flex-direction: column;
+    align-items: center;
+  }
+}
